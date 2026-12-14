@@ -25,7 +25,7 @@ const contactLinks = [
   },
   {
     label: "GitHub",
-    value: "github.com/your-username",
+    value: "github.com/prrajaveen",
     href: GITHUB_URL,
     accent: "#7CE3C4",
     icon: (
@@ -34,7 +34,7 @@ const contactLinks = [
   },
   {
     label: "LinkedIn",
-    value: "linkedin.com/in/your-username",
+    value: "linkedin.com/in/prrajaveen123",
     href: LINKEDIN_URL,
     accent: "#FFB48A",
     icon: (
