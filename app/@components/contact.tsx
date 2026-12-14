@@ -7,8 +7,8 @@ const sora = Sora({ subsets: ["latin"], weight: ["400", "500", "600", "700"] });
 
 // Replace these with your real details.
 const EMAIL = "your@email.com";
-const GITHUB_URL = "https://github.com/your-username";
-const LINKEDIN_URL = "https://www.linkedin.com/in/your-username";
+const GITHUB_URL = "https://github.com/prrajaveen";
+const LINKEDIN_URL = "https://www.linkedin.com/in/prrajaveen123";
 
 const contactLinks = [
   {
